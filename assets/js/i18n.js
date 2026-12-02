@@ -6,7 +6,7 @@
     EMAIL: "contact@menu.codes",
     TURNSTILE_SITE_KEY: "0x4AAAAAAFZ5zwplvZLWBhAV",
     SITE_DOMAIN: "menu.codes",
-    FORM_ENDPOINT: "https://script.google.com/macros/s/AKfycbx_mbX1Odvk_0gzV4GhjnqsbXh9aOt42oiyZvC8yWrnHt1TTr__-wUvDmdppjqFfHyo/exec"
+    FORM_ENDPOINT: "https://script.google.com/macros/s/AKfycbwV84w_g2m5qWoTLZ2To5-lsZSfXxX6tT-1JYzWD1xw-VXs9Sc6rm0jjlBCAXbrjEG7/exec"
   };
 
 
