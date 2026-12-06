@@ -2,11 +2,11 @@
   'use strict';
 
   var CONFIG = {
-    WHATSAPP_NUMBER: "15551234567",
+    WHATSAPP_NUMBER: "+447721382912",
     EMAIL: "contact@menu.codes",
-    TURNSTILE_SITE_KEY: "",
+    TURNSTILE_SITE_KEY: "0x4AAAAAAFZ5zwplvZLWBhAV",
     SITE_DOMAIN: "menu.codes",
-    FORM_ENDPOINT: ""
+    FORM_ENDPOINT: "https://script.google.com/macros/s/AKfycbwV84w_g2m5qWoTLZ2To5-lsZSfXxX6tT-1JYzWD1xw-VXs9Sc6rm0jjlBCAXbrjEG7/exec"
   };
 
 
